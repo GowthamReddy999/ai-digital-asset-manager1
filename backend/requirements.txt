@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+faiss-cpu
+torch
+transformers
+sentence-transformers
+Pillow
+PyPDF2
+python-pptx
+scikit-learn
+pydantic
